@@ -1,0 +1,20 @@
+[submodule "custom_addons/oca/server-ux"]
+	path = custom_addons/oca/server-ux
+	url = https://github.com/OCA/server-ux.git
+	branch = 19.0
+[submodule "custom_addons/oca/reporting-engine"]
+	path = custom_addons/oca/reporting-engine
+	url = https://github.com/OCA/reporting-engine.git
+	branch = 19.0
+[submodule "custom_addons/oca/account-financial-reporting"]
+	path = custom_addons/oca/account-financial-reporting
+	url = https://github.com/OCA/account-financial-reporting.git
+	branch = 19.0
+[submodule "custom_addons/oca/account-reconcile"]
+	path = custom_addons/oca/account-reconcile
+	url = https://github.com/OCA/account-reconcile.git
+	branch = 19.0
+[submodule "custom_addons/oca/account-financial-tools"]
+	path = custom_addons/oca/account-financial-tools
+	url = https://github.com/OCA/account-financial-tools.git
+	branch = 19.0
